@@ -86,13 +86,7 @@
       <p class="kicker">About me</p>
       <h2>From engineering to building real business systems</h2>
       <p>I'm a Computer &amp; Control Engineering graduate from Suez Canal University and a Junior Oracle Developer. I enjoy turning a messy real-world process into a clean data model and screens that just work.</p>
-      <p>My main project, <b>SOCRAT</b>, started as a desktop system in Oracle Forms &amp; Reports and grew into a full web application in Oracle APEX — with role-based access, a live dashboard, inventory, invoicing and a customer portal.</p>
-    </div>
-    <div class="stats reveal">
-      <div class="stat"><b data-count="39">0</b><span>APEX pages built</span></div>
-      <div class="stat"><b data-count="22">0</b><span>tables designed</span></div>
-      <div class="stat"><b data-count="5">0</b><span>user roles</span></div>
-      <div class="stat"><b data-count="3">0</b><span>end-to-end projects</span></div>
+      <p>My main project, <b>SOCRAT</b>, started as a desktop system in Oracle Forms &amp; Reports and grew into a full web application in Oracle APEX — with role-based access, a live dashboard, inventory, invoicing, a customer portal and WhatsApp notifications through a REST API.</p>
     </div>
   </div>
 </section>
@@ -116,7 +110,7 @@
       <article class="skill-card reveal">
         <div class="skill-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 3 12l5 6M16 6l5 6-5 6M14 4l-4 16"/></svg></div>
         <h3>Web</h3>
-        <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React.js</li><li>Tailwind CSS</li><li>RTL layouts</li></ul>
+        <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React.js</li><li>Tailwind CSS</li><li>RTL layouts</li><li>REST APIs</li><li>JSON</li></ul>
       </article>
       <article class="skill-card reveal">
         <div class="skill-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
@@ -143,6 +137,13 @@
       </div>
     </div>
 
+    <div class="stats stats-row reveal">
+      <div class="stat"><b data-count="39">0</b><span>APEX pages</span></div>
+      <div class="stat"><b data-count="22">0</b><span>database tables</span></div>
+      <div class="stat"><b data-count="5">0</b><span>user roles</span></div>
+      <div class="stat"><b data-count="8">0</b><span>job-card statuses</span></div>
+    </div>
+
     <div class="gallery reveal" data-gallery="socrat">
       <figure class="gallery-main">
         <img src="assets/img/socrat/dashboard.jpg" alt="SOCRAT manager dashboard">
@@ -160,6 +161,22 @@
       <div class="feature reveal"><span class="f-ic">🧾</span><h3>Invoicing</h3><p>Maximum discount per role, 14% VAT, partial payments by Cash, Visa, InstaPay or Wallet.</p></div>
       <div class="feature reveal"><span class="f-ic">📱</span><h3>Customer portal</h3><p>Sign up, add cars, book an available slot and cancel it — without calling the center.</p></div>
       <div class="feature reveal"><span class="f-ic">🌓</span><h3>Arabic UI</h3><p>Full RTL interface, light and dark themes per user, Dynamic Actions and Ajax everywhere.</p></div>
+    </div>
+
+    <div class="wa reveal">
+      <div class="wa-text">
+        <span class="badge">New · REST API integration</span>
+        <h3>WhatsApp booking confirmations</h3>
+        <p>When reception confirms a booking, the customer gets a WhatsApp message right away with the car, the plate number, and the date and time of the appointment.</p>
+        <ol class="wa-steps">
+          <li>The receptionist clicks <b>Confirm</b> on the bookings page.</li>
+          <li>An Ajax callback updates the booking status in PL/SQL.</li>
+          <li>A PL/SQL package sends the message as JSON to a WhatsApp REST API, with an access token kept in a settings table.</li>
+          <li>The list refreshes without reloading the page and shows a success message.</li>
+        </ol>
+        <ul class="tags small"><li>REST API</li><li>JSON</li><li>PL/SQL package</li><li>Ajax callback</li></ul>
+      </div>
+      <a href="assets/img/socrat/whatsapp.jpg" target="_blank" rel="noopener" class="wa-img"><img src="assets/img/socrat/whatsapp.jpg" alt="WhatsApp booking confirmation sent by SOCRAT" width="468" height="720" loading="lazy"></a>
     </div>
 
     <div class="erd reveal">
